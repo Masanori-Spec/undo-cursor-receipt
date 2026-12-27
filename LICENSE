@@ -1,0 +1,123 @@
+MIT License
+
+Copyright (c) 2026 UndoCursorReceipt contributors
+Copyright (c) 2026 DocumentAnchorReceipt contributors
+Copyright (c) 2026 TableViewReceipt contributors
+Copyright (c) 2026 ImageRegionReceipt contributors
+Copyright (c) 2026 GridLayoutReceipt contributors
+Copyright (c) 2026 PageFormatReceipt contributors
+Copyright (c) 2026 AreaBooleanReceipt contributors
+Copyright (c) 2026 AffineOrderReceipt contributors
+Copyright (c) 2026 AttributeRunReceipt contributors
+Copyright (c) 2026 RectangleEdgeReceipt contributors
+Copyright (c) 2026 RasterAliasReceipt contributors
+Copyright (c) 2026 ClockTickReceipt contributors
+Copyright (c) 2026 SnapshotListReceipt contributors
+Copyright (c) 2026 BreakCursorReceipt contributors
+Copyright (c) 2026 TokenClassReceipt contributors
+Copyright (c) 2026 PeriodComponentReceipt contributors
+Copyright (c) 2026 ReplacementCursorReceipt contributors
+Copyright (c) 2026 DecoderCursorReceipt contributors
+
+Copyright (c) 2026 ListRemovalReceipt contributors
+
+Copyright (c) 2026 SequenceStreamReceipt contributors
+
+Copyright (c) 2026 LocaleMatchReceipt contributors
+
+Copyright (c) 2026 StampedStateReceipt contributors
+
+Copyright (c) 2026 OffsetIdentityReceipt contributors
+
+Copyright (c) 2026 IndexBoundsReceipt contributors
+
+Copyright (c) 2026 DecimalParseReceipt contributors
+Copyright (c) 2026 CheckedViewReceipt contributors
+Copyright (c) 2026 PropertyEventReceipt contributors
+Copyright (c) 2026 TokenizerDelimiterReceipt contributors
+Copyright (c) 2026 DataReadBoundaryReceipt contributors
+Copyright (c) 2026 TimeUnitScaleReceipt contributors
+Copyright (c) 2026 EnumMapReceipt contributors
+Copyright (c) 2026 IdentityMapReceipt contributors
+Copyright (c) 2026 PathNormalizeReceipt contributors
+Copyright (c) 2026 DateResolveReceipt contributors
+Copyright (c) 2026 CollectorMergeReceipt contributors
+Copyright (c) 2026 ArrayRangeReceipt contributors
+Copyright (c) 2026 LocaleTagReceipt contributors
+Copyright (c) 2026 UriIdentityReceipt contributors
+Copyright (c) 2026 ListFactoryReceipt contributors
+Copyright (c) 2026 StreamPrefixReceipt contributors
+Copyright (c) 2026 PredicateShortCircuitReceipt contributors
+Copyright (c) 2026 ComparatorChainReceipt contributors
+Copyright (c) 2026 StringEscapeReceipt contributors
+Copyright (c) 2026 StringMarginReceipt contributors
+Copyright (c) 2026 CollectorGroupingReceipt contributors
+Copyright (c) 2026 SpliteratorPartitionReceipt contributors
+Copyright (c) 2026 DeepEqualityReceipt contributors
+Copyright (c) 2026 EnumSetReceipt contributors
+Copyright (c) 2026 ResourceCloseReceipt contributors
+Copyright (c) 2026 FutureOutcomeReceipt contributors
+Copyright (c) 2026 ArrayCopyReceipt contributors
+Copyright (c) 2026 DequeEndReceipt contributors
+Copyright (c) 2026 ScannerCursorReceipt contributors
+Copyright (c) 2026 MatcherRegionReceipt contributors
+Copyright (c) 2026 JoinerFrameReceipt contributors
+Copyright (c) 2026 MapUpdateReceipt contributors
+Copyright (c) 2026 OptionalFallbackReceipt contributors
+Copyright (c) 2026 IteratorCursorReceipt contributors
+Copyright (c) 2026 CalendarClampReceipt contributors
+Copyright (c) 2026 Utf16EditReceipt contributors
+Copyright (c) 2026 BufferCursorReceipt contributors
+Copyright (c) 2026 AncestryWalkReceipt contributors
+Copyright (c) 2026 IndexStateReceipt contributors
+Copyright (c) 2026 QuopriFrameReceipt contributors
+Copyright (c) 2026 HtmlEntityReceipt contributors
+Copyright (c) 2026 DollarTemplateReceipt contributors
+Copyright (c) 2026 IntegralSplitReceipt contributors
+Copyright (c) 2026 NormScaleReceipt contributors
+Copyright (c) 2026 SummationOrderReceipt contributors
+Copyright (c) 2026 ExponentScaleReceipt contributors
+Copyright (c) 2026 RemainderModeReceipt contributors
+Copyright (c) 2026 UlpStepReceipt contributors
+Copyright (c) 2026 ToleranceScaleReceipt contributors
+Copyright (c) 2026 FactorMultiplicityReceipt contributors
+Copyright (c) 2026 PrintfNumberReceipt contributors
+Copyright (c) 2026 ExprArithmeticReceipt contributors
+Copyright (c) 2026 TestArityReceipt contributors
+Copyright (c) 2026 CksumFrameReceipt contributors
+Copyright (c) 2026 PathComponentReceipt contributors
+Copyright (c) 2026 CmpWindowReceipt contributors
+Copyright (c) 2026 SideDiffReceipt contributors
+Copyright (c) 2026 SplitChunkReceipt contributors
+Copyright (c) 2026 PrColumnReceipt contributors
+Copyright (c) 2026 FmtParagraphReceipt contributors
+Copyright (c) 2026 TsortTieReceipt contributors
+Copyright (c) 2026 SeqEndpointReceipt contributors
+Copyright (c) 2026 DumpRowReceipt contributors
+Copyright (c) 2026 BaseFrameReceipt contributors
+Copyright (c) 2026 JoinFieldReceipt contributors
+Copyright (c) 2026 WordShapeReceipt contributors
+Copyright (c) 2026 NumfmtScaleReceipt contributors
+Copyright (c) 2026 UniqRunReceipt contributors
+Copyright (c) 2026 TabStopReceipt contributors
+Copyright (c) 2026 FoldColumnReceipt contributors
+Copyright (c) 2026 TacBoundaryReceipt contributors
+Copyright (c) 2026 TailWindowReceipt contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
